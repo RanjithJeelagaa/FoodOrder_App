@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "218021045607",
+    "project_id": "ranjith-94a6f",
+    "storage_bucket": "ranjith-94a6f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218021045607:android:4b4bd8d635277595dc7bc2",
+        "android_client_info": {
+          "package_name": "com.example.fooddel_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1RBHAzSz9-e-DDZK-5iJPlvJXoQpf5m0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218021045607:android:1ca4926969a784a0dc7bc2",
+        "android_client_info": {
+          "package_name": "com.example.reg_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1RBHAzSz9-e-DDZK-5iJPlvJXoQpf5m0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218021045607:android:c5a6591b6729d7bedc7bc2",
+        "android_client_info": {
+          "package_name": "com.example.reg_login_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1RBHAzSz9-e-DDZK-5iJPlvJXoQpf5m0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
