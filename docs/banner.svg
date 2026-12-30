@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-labelledby="title">
+  <title id="title">FD Premium Foods · Flutter food ordering demo</title>
+  <rect width="1080" height="300" rx="26" fill="#172f2c"/>
+  <circle cx="890" cy="150" r="142" fill="#20453d"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="81" fill="#ffb281" font-size="21" letter-spacing="5" font-weight="bold">FLUTTER  /  FIREBASE</text>
+    <text x="56" y="165" fill="#fff7e8" font-size="67" font-weight="bold" letter-spacing="-2">FD Premium Foods</text>
+    <text x="60" y="224" fill="#cae6d9" font-size="27">From menu search to live order history</text>
+  </g>
+  <g stroke-linecap="round">
+    <path d="M850 97q-16-14 0-30M886 90q-18-17 0-39M922 97q-16-14 0-30" fill="none" stroke="#ffdeac" stroke-width="7"/>
+    <path d="M793 153Q809 96 857 116Q886 88 922 118Q960 103 985 153" fill="#fff0ce"/>
+    <path d="M875 142Q826 89 807 112Q821 147 875 142M899 140Q916 82 958 97Q948 138 899 140" fill="#87ce83"/>
+    <circle cx="886" cy="134" r="17" fill="#ff7043"/>
+    <path d="M784 151H994Q982 222 926 233H852Q795 222 784 151" fill="#ff7043"/>
+    <path d="M783 151H995M849 235H929" stroke="#fff1d4" stroke-width="12"/>
+    <path d="M811 173q9 21 29 30" fill="none" stroke="#ffb98e" stroke-width="9"/>
+  </g>
+</svg>

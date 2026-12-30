@@ -43,3 +43,15 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Local settings, duplicate starter files and Firebase configuration
+/.vscode/
+/food_del/
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+.env
+.env.*
+*.pem
+*.p12
+*service-account*.json
